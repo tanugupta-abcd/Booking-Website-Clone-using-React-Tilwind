@@ -7,3 +7,5 @@ const Icon =({icon , ...props})=>{
     return <IconComponent {...props}/>
 }
 export default Icon;
+
+
